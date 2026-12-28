@@ -85,11 +85,9 @@ ask for nothing.
 
 | Component | Version | License |
 | --- | --- | --- |
-| @fontsource/commit-mono | 5.3.0 | OFL-1.1 |
+| @fontsource-variable/archivo | 5.3.0 | OFL-1.1 |
 | @fontsource/inter | 5.3.0 | OFL-1.1 |
 | @fontsource/jetbrains-mono | 5.3.0 | OFL-1.1 |
-| @fontsource/martian-mono | 5.3.0 | OFL-1.1 |
-| @fontsource/space-grotesk | 5.3.0 | OFL-1.1 |
 | @radix-ui/react-dialog | 1.1.23 | MIT |
 | @radix-ui/react-dropdown-menu | 2.1.24 | MIT |
 | @radix-ui/react-label | 2.1.15 | MIT |

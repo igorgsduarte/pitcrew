@@ -18,12 +18,32 @@ dated one. See `docs/release-process.md`.
 ## [Unreleased]
 
 ### Added
+- **The overlay shows the words.** The banner over the sim now shows each phrase that your crew says,
+  not only who speaks. A long phrase stays for up to 10 seconds, and the banner stays on the screen
+  when the text makes it wider.
+- **The incidents window says when a replay does not answer**, and it scrolls to the incident that plays.
 
 ### Changed
+- **A new look for the whole app.** Each screen now opens with one line that says what matters now:
+  the sector that costs you time, the lap of your next stop, or the part that is missing before you
+  race. Each member of the crew has a color: Nina, your race engineer, Kai, your strategist, Cal, your
+  spotter, and Teo, your coach. All that you could do before is still here.
+- **An update no longer opens a window over your screen.** A line at the foot of the menu says that a
+  version waits. PitCrew does not install while iRacing runs, and it now says so before you click.
+- **PitCrew asks before it removes or installs something**: the audio cache, your lap history, the
+  drivers you met, a preset, and the curved monitor correction. It says how much goes away.
+- **Your iRacing changes wait for you.** Values that you changed and did not save are still there when
+  you come back to *Sims*. If iRacing starts first, PitCrew drops them and tells you.
+- **The back button of your mouse and Escape close the open step** in *Voice* and *Sims*, and you stay
+  on the screen.
 
 ### Fixed
+- A setting that PitCrew could not save now shows on each screen, with *Undo it* and *Try again*.
+- A driver tag that could not be saved is kept, and you can send it again.
+- *Language* and long lists of drivers open faster.
 
 ### Removed
+- The bottom bar. The engineer mode, the mute state and the sim connection are at the foot of the menu.
 
 ## [0.11.0] - 2026-11-18
 
